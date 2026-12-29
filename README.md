@@ -1,16 +1,30 @@
-## Hi there 👋
+# Emmanuel A. — Video Editor & AI Video Creator
 
-<!--
-**emmanueloriade7/emmanueloriade7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I create short-form videos, AI-powered ads and explainer videos that help creators and brands hold attention online.
 
-Here are some ideas to get you started:
+Based in Lagos, Nigeria, and working with clients worldwide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Instagram Reels, TikTok videos and YouTube Shorts
+- YouTube video editing
+- AI video creation and AI advertisements
+- Explainer videos and UGC-style adverts
+- Podcast and documentary editing
+
+## Featured project
+
+**[Emmanuel A. Portfolio Website](https://emmanueloriade7.github.io/)**  
+My portfolio website, built with HTML and deployed with GitHub Pages.
+
+Repository: [emmanueloriade7.github.io](https://github.com/emmanueloriade7/emmanueloriade7.github.io)
+
+## Connect with me
+
+- Website: [emmanueloriade7.github.io](https://emmanueloriade7.github.io/)
+- Behance: [emmanuelabiodun15](https://www.behance.net/emmanuelabiodun15)
+- YouTube: [@EmmanuelOriade-l4d](https://www.youtube.com/@EmmanuelOriade-l4d)
+- Instagram: [@emmanuelabiodun00](https://www.instagram.com/emmanuelabiodun00)
+- Email: [emmanueloriade7@gmail.com](mailto:emmanueloriade7@gmail.com)
+
+**Open for projects.** Tell me about your idea, advert or channel, and let's create video that moves people.
